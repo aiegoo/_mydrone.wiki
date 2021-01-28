@@ -1,6 +1,6 @@
 # Introduction
 
-![Yonah Logo](images/yonah-logo.png)
+![Yonah Logo](images/drone-logo.png)
 
 Welcome to the Yonah_ROS_packages wiki!
 
