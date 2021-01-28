@@ -1,1 +1,1 @@
-Copyright (C) 2020 Yonah (yonahbox@gmail.com) for more information visit https://www.yonah.sg/
+Copyright (C) 2021 (onofflink@gmail.com) for more information visit https://www.pf1.36io.co/
