@@ -2,14 +2,19 @@
 
 This section lists the key hardware required to operate Yonah's ROS Packages
 
-* [RUT955](#RUT955_Cellular_Router)
-* [SIM Card](#SIM_Card)
-* [Rockblock 9603](#Rockblock_9603)
-* [Beaglebone Black Industrial](#Beaglebone_Black_Industrial)
-* [Cube Black](#Cube_Black)
-* [Wiz Serial to Ethernet](#Wiz_Serial_to_Ethernet)
-* [Button & Buzzer](#Button_&_Buzzer)
-* [Laptop](#Laptop)
+- [Required Hardware](#required-hardware)
+- [Common](#common)
+  - [RUT955 Cellular Router](#rut955-cellular-router)
+  - [SIM Card](#sim-card)
+  - [Rockblock 9603](#rockblock-9603)
+- [Air](#air)
+  - [Beaglebone Black Industrial](#beaglebone-black-industrial)
+  - [Cube Black](#cube-black)
+  - [Wiz Serial to Ethernet](#wiz-serial-to-ethernet)
+  - [Button & Buzzer](#button--buzzer)
+- [Ground](#ground)
+  - [Laptop](#laptop)
+  - [Land/Air Vehicles](#landair-vehicles)
 
 # Common
 
@@ -66,3 +71,47 @@ Hardware that is required exclusively on ground side
 ## Laptop
 
 A laptop with Ubuntu 20.04 is required to run the Ground Control System to control a fleet of aircraft. 
+
+## Land/Air Vehicles
+| type   | name   | fc   | sensor1   | sensor2   |
+|:---|:--:|:--:|:--:|---:|
+| land   |  jetbot  | jetson nano   |  camera  |    |
+|    |    |    |    |    |
+| Air   | bebop2   | apm(?)   | android  |  fpv camera  |
+|    |    |    | arduino wifi   |    |
+|   * | APM   | pixhracer  | gymbol   | fpv camera   |
+|    |    | pixhawk mini(?)   | raspi   |    |
+|    | dji   | naza m lite   |  fpv camera  |    |
+|    |    |    |follding    |  -  |
+|    |    |  -  |  -  |  -  |
+|    | jti   | pixhawk   | -   | -   |
+|    |    |    |  -  |  -  |
+|    |  sky (흰색) |  naze32   | camera   |  -  |
+|    |    | cleanflight   |  -  | -   |
+|    | Darl   | spracing f3 6dot   |    |    |
+|    |    |    |    |    |
+| joystick   | Devention   |  -  |  -  | -   |
+|    |    |  devo F12  |  -  |  -  |
+|    |  radioshark  |  -  |   - |  -  |
+|    |    |    | -   |  -  |
+|    |  shanwan  |  os3  |  for jetbot  |    |
+|    |    |    |    |    |
+| Module   | LORA Gateway   |  -  |  -  |  -  |
+|    | Lora Shield   | -   |  -  | -   |
+|    | Arduino mono   |  -  |  -  |  -  |
+|    | Arduino wifi   |  -  |  -  |  -  |
+|    |  Raspi 4  |    |    |    |
+|    |    |    |  -  |  -  |
+|    |    |    | -   |  -  |
+|  Board  | Jetson nano   |    |  -  |  -  |
+|    |    |    |   - |  -  |
+|    |  Jetson AGX Xavier  |    |  -  |  -  |
+|    |    |    |  -  |   - |
+|  Sensors  | Ambient   |  temp  |  humid  |  -  |
+|    | 3d camera   |  usb  |  -  |  -  |
+|    | IR   | 5cm   |  -  |  -  |
+|    |    |    |  -  |   - |
+| Parts   |    |    | -   | -   |
+|    |    |    |  -  |  -  |
+|    |    |    |  -  |   - |
+|    |    |    | -   |  -  |
