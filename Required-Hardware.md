@@ -90,9 +90,9 @@ A laptop with Ubuntu 20.04 is required to run the Ground Control System to contr
 |    |    | cleanflight   |  -  | -   |
 |    | Darl   | spracing f3 6dot   |    |    |
 |    |    |    |    |    |
-| joystick   | Devention   |  -  |  -  | -   |
-|    |    |  devo F12  |  -  |  -  |
-|    |  radioshark  |  -  |   - |  -  |
+| RC   | Devention   |  -  |  -  | -   |
+|    |    |  devo F12e (black)  |  -  |  -  |
+|    |  radiolink  |  -  |   - |  -  |
 |    |    |    | -   |  -  |
 |    |  shanwan  |  os3  |  for jetbot  |    |
 |    |    |    |    |    |
@@ -111,7 +111,7 @@ A laptop with Ubuntu 20.04 is required to run the Ground Control System to contr
 |    | 3d camera   |  usb  |  -  |  -  |
 |    | IR   | 5cm   |  -  |  -  |
 |    |    |    |  -  |   - |
-| Parts   |    |    | -   | -   |
+| Parts   | Uart   |  2  | -   | -   |
 |    |    |    |  -  |  -  |
 |    |    |    |  -  |   - |
 |    |    |    | -   |  -  |
