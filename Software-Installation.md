@@ -122,7 +122,7 @@ Finaly, upload SBD server-based files ([sbd_from_server.py](https://github.com/y
 
 ## Systemd setup
 
-To set up the admin account on the server, you will need to clone the [yonah scripts](https://github.com/yonahbox/yonah_scripts) repo, go to the `setup/aws` directory and run `systemd_setup.sh`. This will download the required files, copy them to the correct location and enable the required systemd services for the script to function properly.
+To set up the admin account on the server, you will need to clone the [_mydrone scripts](https://github.com/aiegoo/_mydrone-scripts) repo, go to the `setup/aws` directory and run `systemd_setup.sh`. This will download the required files, copy them to the correct location and enable the required systemd services for the script to function properly.
 
 # Initial setup of identifiers system
 
