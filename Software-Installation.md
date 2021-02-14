@@ -17,7 +17,7 @@ A brief overview of the installation procedure
 
 ## Script Method
 
-Follow [this](https://www.digikey.com/eewiki/display/linuxonarm/BeagleBone+Black#BeagleBoneBlack-InstallKernelandRootFileSystem) link to install Ubuntu 20.04 onto a micro SD card. Once it has been installed, clone the [yonah_scripts](https://github.com/aiegoo/_mydrone-scripts) repo and run the bonesetup scripts
+Follow [this](https://www.digikey.com/eewiki/display/linuxonarm/BeagleBone+Black#BeagleBoneBlack-InstallKernelandRootFileSystem) link to install Ubuntu 20.04 onto a micro SD card. Once it has been installed, clone the [_mydrone-scripts](https://github.com/aiegoo/_mydrone-scripts) repo and run the bonesetup scripts
 
 ``` 
 git clone https://github.com/aiegoo/_mydrone-scripts.git
