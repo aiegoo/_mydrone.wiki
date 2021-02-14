@@ -1,6 +1,6 @@
 # Required Hardware
 
-This section lists the key hardware required to operate Yonah's ROS Packages
+This section lists the key hardware required to operate _mydrone's ROS Packages
 
 - [Required Hardware](#required-hardware)
 - [Common](#common)
