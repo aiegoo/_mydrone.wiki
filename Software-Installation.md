@@ -76,7 +76,7 @@ The server should be running Ubuntu 16.04, 18.04 or 20.04. 4 main steps are requ
 > The setup has been tested with Amazon Web Services (AWS) server. It should work on other services that also run Linux, but the installation procedures may be slightly different.
 ## Data Link (Tech) script
 
-The script for Data Link (Tech) is **socket_server.py** and it can be found in the [Yonah_scripts](https://github.com/aiegoo/_mydrone-scripts/blob/master/AWS/socket_server.py) folder. This script should be downloaded from the repository and added to the home folder of the server.
+The script for Data Link (Tech) is **socket_server.py** and it can be found in the [_mydrone-scripts](https://github.com/aiegoo/_mydrone-scripts/blob/master/AWS/socket_server.py) folder. This script should be downloaded from the repository and added to the home folder of the server.
 
 After adding the script, the next step is to set the script to autostart on server bootup. This is done using crontab (@TODO: This will eventually be deprecated in favour of systemd, so as to standardize with other components of the server)
 
