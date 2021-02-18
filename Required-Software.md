@@ -1,6 +1,6 @@
 # Required Software
 
-This section lists the key software packages required to operate Yonah's ROS Packages
+This section lists the key software packages required to operate _mydrone's ROS Packages
 
 * [Common](#Common)
 * [Air](#Air)

@@ -12,16 +12,16 @@ A brief overview of the installation procedure
 
 - Set up Ubuntu 20.04 for the bone
 - Update system packages and install required packages
-- Clone the yonah ROS [repo](https://github.com/yonahbox/yonah_ros_packages) and set up the ROS environment
+- Clone the _mydrone ROS [repo](https://github.com/aiegoo/_mydrone-ROS-packages) and set up the ROS environment
 - Perform post-installation tasks
 
 ## Script Method
 
-Follow [this](https://www.digikey.com/eewiki/display/linuxonarm/BeagleBone+Black#BeagleBoneBlack-InstallKernelandRootFileSystem) link to install Ubuntu 20.04 onto a micro SD card. Once it has been installed, clone the [yonah_scripts](https://github.com/yonahbox/yonah_scripts) repo and run the bonesetup scripts
+Follow [this](https://www.digikey.com/eewiki/display/linuxonarm/BeagleBone+Black#BeagleBoneBlack-InstallKernelandRootFileSystem) link to install Ubuntu 20.04 onto a micro SD card. Once it has been installed, clone the [_mydrone-scripts](https://github.com/aiegoo/_mydrone-scripts) repo and run the bonesetup scripts
 
 ``` 
-git clone https://github.com/yonahbox/Yonah_scripts.git
-cd Yonah_scripts/setup
+git clone https://github.com/aiegoo/_mydrone-scripts.git
+cd scripts/setup
 bash bone_setup.sh
 ```
 
@@ -62,7 +62,7 @@ chmod 600 /etc/dropbear/authorized_keys
 
 # Ground Side Installation
 
-Clone the [yonah scripts](https://github.com/yonahbox/yonah_scripts) repo and go to the `setup` directory. run the `gcs_setup.sh` script. This script will install all the required packages and build telegram. At the end of the setup, it will ask for a phone number, this is the phone number that will be used by the GCS. It will the ask for an OTP sent to telegram. After this, it will ask for the admin phone number. This is the phone number used by the admin account. The script will pause after this is given and you will need another authorized GCS. In the authorized GCS, you will need to go to full menu>change identifiers>add new ground identifier and provide the required information. Once you click ok, it will send a message to admin which will set the device id for the ground device. The setup script on the ground device should have exited now and you can restart the GCS to complete the setup
+Clone the [_mydrone scripts](https://github.com/aiegoo/_mydrone-scripts) repo and go to the `setup` directory. run the `gcs_setup.sh` script. This script will install all the required packages and build telegram. At the end of the setup, it will ask for a phone number, this is the phone number that will be used by the GCS. It will the ask for an OTP sent to telegram. After this, it will ask for the admin phone number. This is the phone number used by the admin account. The script will pause after this is given and you will need another authorized GCS. In the authorized GCS, you will need to go to full menu>change identifiers>add new ground identifier and provide the required information. Once you click ok, it will send a message to admin which will set the device id for the ground device. The setup script on the ground device should have exited now and you can restart the GCS to complete the setup
 
 # Server Side Installation
 
@@ -76,7 +76,7 @@ The server should be running Ubuntu 16.04, 18.04 or 20.04. 4 main steps are requ
 > The setup has been tested with Amazon Web Services (AWS) server. It should work on other services that also run Linux, but the installation procedures may be slightly different.
 ## Data Link (Tech) script
 
-The script for Data Link (Tech) is **socket_server.py** and it can be found in the [Yonah_scripts](https://github.com/yonahbox/Yonah_scripts/blob/master/AWS/socket_server.py) folder. This script should be downloaded from the repository and added to the home folder of the server.
+The script for Data Link (Tech) is **socket_server.py** and it can be found in the [_mydrone-scripts](https://github.com/aiegoo/_mydrone-scripts/blob/master/AWS/socket_server.py) folder. This script should be downloaded from the repository and added to the home folder of the server.
 
 After adding the script, the next step is to set the script to autostart on server bootup. This is done using crontab (@TODO: This will eventually be deprecated in favour of systemd, so as to standardize with other components of the server)
 
@@ -122,7 +122,7 @@ Finaly, upload SBD server-based files ([sbd_from_server.py](https://github.com/y
 
 ## Systemd setup
 
-To set up the admin account on the server, you will need to clone the [yonah scripts](https://github.com/yonahbox/yonah_scripts) repo, go to the `setup/aws` directory and run `systemd_setup.sh`. This will download the required files, copy them to the correct location and enable the required systemd services for the script to function properly.
+To set up the admin account on the server, you will need to clone the [_mydrone scripts](https://github.com/aiegoo/_mydrone-scripts) repo, go to the `setup/aws` directory and run `systemd_setup.sh`. This will download the required files, copy them to the correct location and enable the required systemd services for the script to function properly.
 
 # Initial setup of identifiers system
 
