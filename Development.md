@@ -1,6 +1,6 @@
 # Introduction
 
-This is the developer docs for Yonah's Ops Ground Control. Its aim is to break down the architecture of the OGC code in a simple manner, so that a new developer who wishes to improve the system will find it easier to get started.
+This is the developer docs for _mydrone's Ops Ground Control. Its aim is to break down the architecture of the OGC code in a simple manner, so that a new developer who wishes to improve the system will find it easier to get started.
 
 # Overview
 
