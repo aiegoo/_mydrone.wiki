@@ -1,7 +1,7 @@
 # Planned Improvements to OGC
 | IMU Context Control |  | IMU standard control |    | INS / GNSS |   | Fail Safe |   | Hardware |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| * Flight Path Control      * Contextual data pipeline * SLAM * PID Control       * AI Navigator |  | Smart GNSS / INS |   | RTH, Home Detection Powered by OpenCV / Autonomous Flight Control |  |   Live Mission-responsive Firmware Update |   |  To be continued [](https://www.vorasky.com/technology)
+| * Flight Path Control      * Contextual data pipeline      * SLAM * PID Control        * AI Navigator |  | Smart GNSS / INS |   | RTH, Home Detection Powered by OpenCV / Autonomous Flight Control |  |   Live Mission-responsive Firmware Update |   |  To be continued [.](https://www.vorasky.com/technology)
 
 
 The following improvements are planned for _mydrone's Ops Ground Control
