@@ -1,12 +1,12 @@
 # Introduction
 
-This is the developer docs for Yonah's Ops Ground Control. Its aim is to break down the architecture of the OGC code in a simple manner, so that a new developer who wishes to improve the system will find it easier to get started.
+This is the developer docs for _mydrone's Ops Ground Control. Its aim is to break down the architecture of the OGC code in a simple manner, so that a new developer who wishes to improve the system will find it easier to get started.
 
 # Overview
 
 The Ops Ground Control is designed around the ROS framework in a Linux environment. It interfaces with MAVlink based autopilots through the MAVROS node
 
-![OGC Architecture](images/ogc/development/ogc_dev_architecture.png)
+![dev_architecture](https://user-images.githubusercontent.com/42961200/109090454-51e83f80-7756-11eb-9536-8140dc5e1230.jpeg)
 
 * **Link**: Nodes handling the three main communication links (Telegram, SMS, SBD)
 * **Despatcher**: Centralized nodes to consolidate and forward messages between the links and other nodes

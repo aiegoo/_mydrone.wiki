@@ -4,7 +4,7 @@ This section contains the setup instructions for Yonah's ROS Packages
 
 # System Compatibility
 
-As of August 2020, all of Yonah's ROS Packages haved been tested to work on the following OS and distros:
+As of February 2021, all of _mydrone's ROS Packages have been tested to work on the following OS and distros:
 
 * Ubuntu 16.04, ROS Kinetic
 * Ubuntu 20.04, ROS Noetic

@@ -1,6 +1,10 @@
 # Planned Improvements to OGC
+| IMU Context Control |  | IMU standard control |    | INS / GNSS |   | Fail Safe |   | Hardware |   |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| * Flight Path Control      *  Contextual data pipeline      *  SLAM        * PID Control        * AI Navigator |  | Smart GNSS / INS |   | RTH, Home Detection Powered by OpenCV / Autonomous Flight Control |  |   Live Mission-responsive Firmware Update |   |  To be continued [.](https://www.vorasky.com/technology)
 
-The following improvements are planned for Yonah's Ops Ground Control
+
+The following improvements are planned for _mydrone's Ops Ground Control
 
 ## Despatchers
 
@@ -9,7 +13,7 @@ The air and ground despatchers are kept as separate nodes.
 * The ground despatcher creates a new aircraft class for each aircraft, to monitor link status and heartbeat sending for each aircraft.
 * The air despatcher monitors link status and heartbeat sending in its main class; it does not spawn a separate class for each GCS as the current assumes a single GCS in the overall system.
 
-The "aircraft class" system used by the ground despatcher can be used by the air despatcher to accomodate **multi-GCS scenarios**. This would help to make both despatchers more symmetrical, making it easier to modularize the code for both nodes.
+The "aircraft class" system used by the ground despatcher can be used by the air despatcher to accommodate **multi-GCS scenarios**. This would help to make both despatchers more symmetrical, making it easier to modularize the code for both nodes.
 
 ## Feedback Message System
 

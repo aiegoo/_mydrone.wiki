@@ -18,6 +18,6 @@ The software is designed to run on Ubuntu 20.04, ROS Noetic
 
 # Licensing
 
-All software in this repository is released under the GNU-GPL-v3 license. We hope that the documentation provided here contributes towards ~~~Yonah's~~~ tenet of democratizing technology in the open source movement.
+
 
 ![flight-test](images/flight-test.jpg)
