@@ -1,4 +1,5 @@
 # Introduction
+[S1000 install](./s1000.md)
 
 ![_mydrone Logo](images/drone-logo.png)
 
