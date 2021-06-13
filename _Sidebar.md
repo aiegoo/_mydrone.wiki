@@ -11,7 +11,7 @@
 ### [Overview](Ops-Ground-Control-(OGC))
 
 ### Setup
-* [s100 install](https://github.com/aiegoo/_mydrone/wiki/s1000)
+* [s1000 install](https://github.com/aiegoo/_mydrone/wiki/s1000), [s900 spec](https://github.com/aiegoo/_mydrone/wiki/s900)
 * Integrating a new aircraft/GCS
 * Establishing a delivery node
 
