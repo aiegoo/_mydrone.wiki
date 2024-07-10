@@ -51,4 +51,4 @@
 * [RQt](OGC-RQt)
 * [Statustext Handling](Statustext)
 * [Planned Improvements](Planned-Improvements)
-* [2024 UAM Roadmap Korea](2024 Drone Roadmap ‐ Korea)
+* [2024 UAM Roadmap Korea](2024DroneRoadmap-Korea)
